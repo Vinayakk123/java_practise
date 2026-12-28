@@ -27,5 +27,6 @@ public class Calculatorpractice {
         c.sum(4, 5);
         c.sub(4, 5);
         c.multiplication(4, 5);
+        System.out.println("Enter two numbers for addition:");
     }
 }
