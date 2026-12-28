@@ -101,5 +101,6 @@ public class practiseClassreport {
         System.out.println(
                 topper.map(s -> s.name).orElse("None")
         );
+        System.out.println("\n--------------------------------");
     }
 }
