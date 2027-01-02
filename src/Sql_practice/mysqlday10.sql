@@ -8,6 +8,8 @@ CREATE TABLE students (
     branch VARCHAR(50),
     marks DECIMAL(5,2)
 );
+--  here inserted data
+
 INSERT INTO students (name, age, email, branch, marks)
 VALUES
 ('mohid', 21, 'rahul@gmail.com', 'CSE', 85.50),
